@@ -1,4 +1,4 @@
-# commit convention
+# Commit convention
 
 ## Commit message convention
 
