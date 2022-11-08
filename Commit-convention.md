@@ -4,10 +4,18 @@
 
 ```
 type: 제목
-(한 줄 띄워 분리)
+(두 줄 띄워 분리)
 body
-(한 줄 띄워 분리)
+(두 줄 띄워 분리)
 footer
+```
+## 공동 작업자
+```
+// body 맨 위에
+Co-authored-by: hhnn0 <hyun0520ho@gmail.com>
+Co-authored-by: [깃허브 ID] <[이메일]@gmail.com>
+Co-authored-by: [깃허브 ID] <[이메일]@gmail.com>
+Co-authored-by: [깃허브 ID] <[이메일]@gmail.com>
 ```
 
 ## Commit Types
