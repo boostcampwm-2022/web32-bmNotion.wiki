@@ -26,7 +26,8 @@ refactor - 리팩토링
 comment - 주석 추가 및 변경
 docs - 문서를 수정한 경우
 test - 테스트 추가, 테스트 리팩토링
-chore - 
-rename - 
-remove - 
+chore - 빌드 태스크 업데이트. 패키지 매니저를 설정하는 경우
+rename - 파일 혹은 폴더명을 수정하거나 옮기는 작업만인 경우
+remove - 파일을 삭제하는 작업만 수행한 경우
+!breaking
 ```
