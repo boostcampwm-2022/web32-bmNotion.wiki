@@ -20,6 +20,6 @@ bmNotion은  Notion의 주요 기능을 클론 코딩한 프로젝트입니다.
 
 ## 기술 스택
 
-<img src="https://img.shields.io/badge/html5-E34F26?style=for-the-badge&logo=html5&logoColor=white">
+<img src="https://img.shields.io/badge/html5-E34F26?style=for-the-badge&logo=react&logoColor=white">
 
 ## 기능
