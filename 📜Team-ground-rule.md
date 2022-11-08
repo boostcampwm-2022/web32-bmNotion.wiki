@@ -21,4 +21,7 @@
 
 Airbnb javascript  style guide
 
-#
+## 커밋 컨벤션
+## 브런치 컨벤션
+## 이슈 컨벤션
+## PR 컨벤션
