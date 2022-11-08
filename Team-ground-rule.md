@@ -1,8 +1,5 @@
 # 미팅 방식
-:스크롤::끝이_말린_페이지::영수증::클립보드:
 ## 오프라인 코어타임
-![1f4dc](https://user-images.githubusercontent.com/82529771/200474205-89e9bdd2-ca3a-4b31-b9cb-b3317851d772.png)
-
 
 ### 시간
 
