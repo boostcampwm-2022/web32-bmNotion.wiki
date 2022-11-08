@@ -1,4 +1,4 @@
-# PR convention
+# PR Convention
 
 ## PR template
 
