@@ -1,13 +1,13 @@
-# Title
+## Title
 앞에  [FE], [BE], [ALL]을 붙이기
 
-# 라벨 종류
+## 라벨 종류
 
 feature, bug, front-end, back-end, refactor, optional, infra, UI, test, docs, release
 
-# 이슈 내용 템플릿
+## 이슈 내용 템플릿
 
-## feature, refactor, infra..
+### feature, refactor, infra..
 ```
 ## 기능 상세
 
@@ -16,7 +16,7 @@ feature, bug, front-end, back-end, refactor, optional, infra, UI, test, docs, re
 - [ ] 기능
 ```
 
-## bug
+### bug
 ```
 ## 버그가 발생한 기능
 
