@@ -1,5 +1,5 @@
-# Issue 컨벤션
-- Title 앞에  [FE], [BE], [ALL]을 붙이기
+# Title
+앞에  [FE], [BE], [ALL]을 붙이기
 
 # 라벨 종류
 
