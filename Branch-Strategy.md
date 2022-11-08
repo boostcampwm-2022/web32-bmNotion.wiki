@@ -6,8 +6,6 @@
 # 우리만의 브랜치 전략
 
 ## How it works
-![image](https://user-images.githubusercontent.com/73741112/200482242-102f7481-9fba-433f-bb41-373cc8492072.png)
-> [원본 게시물](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow)
 ### 개발 및 주요 지점
 **feature > develop > release > hotfix > main**
 
@@ -16,6 +14,7 @@
 * main branch는 공식 release histor를 저장하고 develop branc는 기능에 대한 통합 브랜치 역할을 함.
 
 ### 메인 브랜치
+![image](https://user-images.githubusercontent.com/73741112/200482242-102f7481-9fba-433f-bb41-373cc8492072.png)
 
 메인 브랜치는 main branch와 develop branch 두 종류이다.
 
@@ -75,5 +74,6 @@ release-* - 다음 버전 출시를 준비하는 브랜치. develop 브랜치를
 hotfix-* - main 브랜치에서 발행한 버그를 수정하는 브랜치.
 ```
 
-
 ***
+
+[사진 원본 게시물](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow)
