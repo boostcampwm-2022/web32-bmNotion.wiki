@@ -1,8 +1,8 @@
 <h1>Sidebar</h1>
-<h1>list</h1>
+<h1>conventions</h1>
 <ul>
-    <li>1</li>
-    <li>2</li>
-    <li>3</li>
-    <li>4</li>
+    <li><a href="">commit</a></li>
+    <li><a href="">branch</a></li>
+    <li><a href="">issue</a></li>
+    <li><a href="">Pull request</a></li>
 </ul>
