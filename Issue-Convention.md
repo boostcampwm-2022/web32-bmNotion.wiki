@@ -5,7 +5,7 @@
 
 feature, bug, front-end, back-end, refactor, optional, infra, UI, test, docs, release
 
-## 이슈 내용 템플릿
+## Issue Template
 
 ### feature, refactor, infra..
 ```
