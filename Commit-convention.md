@@ -10,8 +10,6 @@ body
 footer
 ```
 
-footer - issue ID 명시
-
 ## Commit Types
 
 ```
