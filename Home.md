@@ -1,6 +1,6 @@
 ## 팀 _BM Notion_
 
-Never Break Mind
+### Never Break Mind
 
 중요한 건 _"꺾이지 않는 마음"_
 
