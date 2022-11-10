@@ -1,6 +1,4 @@
-# bmNotion
-
-## 팀 소개
+## 팀 _BM Notion_
 
 Never Break Mind
 
