@@ -17,9 +17,7 @@
 :clipboard: [Tech Spec](https://github.com/boostcampwm-2022/web32-bmNotion/wiki/Tech-Spec)
 
 ## 기술 스택
-
-react
-express
+(.. 아직 미정)
 
 ![NodeJS](https://img.shields.io/badge/Node.js-v14.4.0-339933?logo=node.js&style=plastic)
 ![typescript](https://img.shields.io/badge/typescript-v4.1.2-007acc?logo=typescript&style=plastic)
