@@ -8,7 +8,7 @@ Never Break Mind
 
 |J064|J175|J178|J190|
 |---|---|---|---|
-|사진|사진|![프로필 사진](https://user-images.githubusercontent.com/73741112/201021968-869346ed-9bc5-424c-a823-c4352379f643.jpeg)|사진|
+|사진|사진|![프로필 사진](https://user-images.githubusercontent.com/73741112/201021968-869346ed-9bc5-424c-a823-c4352379f643.jpeg){: width="100" height="100"}|사진|
 |[김현호](https://github.com/hhnn0)|[장현준](https://github.com/jhj9109)|[전인성](https://github.com/jis8140)|[정현우](https://github.com/ingyobot)|
 
 
