@@ -21,7 +21,9 @@
   <img src="https://user-images.githubusercontent.com/73741112/201063725-7351263b-d965-489c-b24a-5eca98f836e6.png" alt="logo" width="350" height="350" />
 </p> 
 
-:clipboard: [Tech Spec](https://github.com/boostcampwm-2022/web32-bmNotion/wiki/Tech-Spec)
+### 💁🏻 Wiki
+
+* :clipboard: [Tech Spec](https://github.com/boostcampwm-2022/web32-bmNotion/wiki/Tech-Spec)
 
 ## 기술 스택
 (.. 아직 미정)
