@@ -6,7 +6,7 @@
 
 단계: Draft > Review required > Reviewed > Approved 
 
-리뷰어: 멘토님
+리뷰어: [@장현석 멘토님](https://github.com/pocojang)
 
 Approvals: 
 
