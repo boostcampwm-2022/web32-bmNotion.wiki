@@ -11,6 +11,8 @@
 
 [📜Team ground rule](https://github.com/boostcampwm-2022/web32-bmNotion/wiki/%F0%9F%93%9CTeam-ground-rule)
 
+저희 팀원은 프론트엔드, 백엔드 구분 없이 개발에 임합니다.
+
 ## 프로젝트 소개
 
 팀 단위로 워크 스페이스를 생성하고, 실시간으로 문서를 공동 편집하는 서비스를 노션을 벤치 마킹하여 제작합니다. <br>
