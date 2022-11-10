@@ -15,7 +15,12 @@
 
 ## 프로젝트 소개
 
-팀 단위로 워크 스페이스를 생성하고, 실시간으로 문서를 공동 편집하는 서비스를 노션을 벤치 마킹하여 제작합니다. <br>
+> 저희 프로젝트는 팀 단위로 워크 스페이스를 생성하고, 실시간으로 문서를 공동 편집하는 협업 에디터 웹 서비스를 제작하였습니다.
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/73741112/201063725-7351263b-d965-489c-b24a-5eca98f836e6.png" alt="logo" width="350" height="350" />
+</p> 
+
 :clipboard: [Tech Spec](https://github.com/boostcampwm-2022/web32-bmNotion/wiki/Tech-Spec)
 
 ## 기술 스택
