@@ -9,7 +9,7 @@
 * 50분 회의 10분 휴식
 * 회의 5분 전에 접속하기!!
 
-### 컨벤션
+## 컨벤션
 
 * [Commit Convention](https://github.com/boostcampwm-2022/web32-bmNotion/wiki/Commit-convention)
 
