@@ -15,13 +15,12 @@
 
 50분 회의 10분 휴식
 
-# 컨벤션
+### 컨벤션
 
-## 코드 컨벤션
+* [Commit Convention](https://github.com/boostcampwm-2022/web32-bmNotion/wiki/Commit-convention)
 
-Airbnb javascript  style guide
+* [Branch Strategy](https://github.com/boostcampwm-2022/web32-bmNotion/wiki/Branch-Strategy)
 
-## 커밋 컨벤션
-## 브런치 컨벤션
-## 이슈 컨벤션
-## PR 컨벤션
+* [Issue Convention](https://github.com/boostcampwm-2022/web32-bmNotion/wiki/Issue-Convention)
+
+* [PullRequest Convention](https://github.com/boostcampwm-2022/web32-bmNotion/wiki/PR-Convention)
