@@ -25,6 +25,7 @@
 
 * :clipboard: [Tech Spec](https://github.com/boostcampwm-2022/web32-bmNotion/wiki/Tech-Spec)
 * :memo: [Backlog & Loadmap](https://docs.google.com/spreadsheets/d/1mNCnT3gwvBx2rRCcqKtVunsq4QcMKSDxoTbR87z7YYE/edit?usp=sharing)
+* :books: [Story Board](https://www.figma.com/file/ArXJTWAcg7QkQBcpoLjotw/bmNotion?node-id=65%3A1227)
 
 ## 기술 스택
 (.. 아직 미정)
