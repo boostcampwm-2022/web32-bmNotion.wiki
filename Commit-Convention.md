@@ -13,9 +13,9 @@ footer
 ```
 // body 맨 위에
 Co-authored-by: hhnn0 <hyun0520ho@gmail.com>
-Co-authored-by: [깃허브 ID] <[이메일]@gmail.com>
-Co-authored-by: [깃허브 ID] <[이메일]@gmail.com>
-Co-authored-by: [깃허브 ID] <[이메일]@gmail.com>
+Co-authored-by: [jhj9109] <janghj18@gmail.com>
+Co-authored-by: [jis8140] <jeoninseong8140@gmail.com>
+Co-authored-by: [ingyobot] <woo981216@gmail.com>
 ```
 
 ## Commit Types
