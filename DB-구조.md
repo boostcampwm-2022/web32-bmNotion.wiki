@@ -24,3 +24,7 @@
 - blocks
 - pages
 - font
+
+## jwt
+- accesstoken
+- refreshtoken
