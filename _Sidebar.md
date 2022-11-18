@@ -9,4 +9,7 @@
     <li><a href="https://github.com/boostcampwm-2022/web32-bmNotion/wiki/Issue-Convention">issue</a></li>
     <li><a href="https://github.com/boostcampwm-2022/web32-bmNotion/wiki/PR-Convention">Pull request</a></li>
 </ul>
-<b> Retrospective</b>
+<b> Retrospective </b>
+<ul>
+   <li><a> 11/18 주간 회고 </a></li>
+</ul>
