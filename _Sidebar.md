@@ -9,3 +9,4 @@
     <li><a href="https://github.com/boostcampwm-2022/web32-bmNotion/wiki/Issue-Convention">issue</a></li>
     <li><a href="https://github.com/boostcampwm-2022/web32-bmNotion/wiki/PR-Convention">Pull request</a></li>
 </ul>
+<b> Retrospective</b>
