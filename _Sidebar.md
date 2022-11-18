@@ -11,5 +11,5 @@
 </ul>
 <b> Retrospective </b>
 <ul>
-   <li><a> 11/18 주간 회고 </a></li>
+   <li><a href="https://github.com/boostcampwm-2022/web32-bmNotion/wiki/11-18-%EC%A3%BC%EA%B0%84%ED%9A%8C%EA%B3%A0%EB%A1%9D"> 11/18 주간 회고록 </a></li>
 </ul>
