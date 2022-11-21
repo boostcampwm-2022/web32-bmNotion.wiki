@@ -1,5 +1,9 @@
 # Commit convention
 
+## Pre Commit
+
+커밋 전에 `npm run format`로 프리티어를 실행하고 커밋하기
+
 ## Commit message convention
 
 ```
