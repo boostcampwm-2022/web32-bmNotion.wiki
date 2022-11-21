@@ -38,6 +38,7 @@ rename - 파일 혹은 폴더명을 수정하거나 옮기는 작업만인 경�
 remove - 파일을 삭제하는 작업만 수행한 경우
 !breaking change - 커다란 API 변경, DB 테이블 변경, 급하게 치명적인 버그를 고쳐야 하는 경우
 !hotfix - 핫픽스
+merge - FE, BE 공동으로 작업하는 경우
 ```
 
 ## commit title
