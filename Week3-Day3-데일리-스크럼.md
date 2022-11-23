@@ -4,14 +4,15 @@
 
 ## 개인 분담 작업
 ### 김현호
-- response message 리펙토링
-- 페이지 로직 API
 
 ### 전인성
 - 페이지 로직 API
 - CRUD 수정
 
 ### 정현우
+
+- response message 리펙토링
+- 페이지 로직 API
 
 ### 장현준
 
