@@ -28,7 +28,6 @@
   <li><a href=""> Day 2 </a></li>
   <li><a href=""> Day 3 </a></li>
   <li><a href=""> Day 4 </a></li>
-  <li><a href=""> Day 5 </a></li>
 </ul> 
 </div>
 </details>
@@ -40,7 +39,6 @@
   <li><a href=""> Day 2 </a></li>
   <li><a href=""> Day 3 </a></li>
   <li><a href=""> Day 4 </a></li>
-  <li><a href=""> Day 5 </a></li>
 </ul> 
 </div>
 </details>
@@ -52,7 +50,6 @@
   <li><a href=""> Day 2 </a></li>
   <li><a href=""> Day 3 </a></li>
   <li><a href=""> Day 4 </a></li>
-  <li><a href=""> Day 5 </a></li>
 </ul> 
 </div>
 </details>
@@ -64,7 +61,17 @@
   <li><a href=""> Day 2 </a></li>
   <li><a href=""> Day 3 </a></li>
   <li><a href=""> Day 4 </a></li>
-  <li><a href=""> Day 5 </a></li>
+</ul> 
+</div>
+</details>
+<details>
+<summary>Week6</summary>
+<div markdown="1">
+<ul>
+  <li><a href=""> Day 1 </a></li>
+  <li><a href=""> Day 2 </a></li>
+  <li><a href=""> Day 3 </a></li>
+  <li><a href=""> Day 4 </a></li>
 </ul> 
 </div>
 </details>
