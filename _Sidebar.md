@@ -14,11 +14,11 @@
 
 <h2> :rocket: 스프린트 </h2>
    <li><a href=""> Week 1 </a></li>
-   <li><a href=""> Week 2 </a></li>
-   <li><a href=""> Week 3 </a></li>
-   <li><a href=""> Week 4 </a></li>
-   <li><a href=""> Week 5 </a></li>
-   <li><a href=""> Week 6 </a></li>
+   <li><a href="https://github.com/boostcampwm-2022/web32-bmNotion/wiki/Week2-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8"> Week 2 </a></li>
+   <li><a href="https://github.com/boostcampwm-2022/web32-bmNotion/wiki/Week3-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8"> Week 3 </a></li>
+   <li><a href="https://github.com/boostcampwm-2022/web32-bmNotion/wiki/Week4-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8"> Week 4 </a></li>
+   <li><a href="https://github.com/boostcampwm-2022/web32-bmNotion/wiki/Week5-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8"> Week 5 </a></li>
+   <li><a href="https://github.com/boostcampwm-2022/web32-bmNotion/wiki/Week6-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8"> Week 6 </a></li>
 
 <h2> :date: 데일리 스크럼 </h2>
 
