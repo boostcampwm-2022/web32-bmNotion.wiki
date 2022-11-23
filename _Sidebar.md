@@ -1,8 +1,8 @@
 <h1><a href="https://github.com/boostcampwm-2022/web32-bmNotion/wiki">Home</a></h1>
 <h2>프로젝트<h2>
-<h3><a href="https://github.com/boostcampwm-2022/web32-bmNotion/wiki/%F0%9F%93%9CTeam-ground-rule">ground rule</a><h3>
+<h3><a href="https://github.com/boostcampwm-2022/web32-bmNotion/wiki/%F0%9F%93%9CTeam-ground-rule">그라운드 룰</a><h3>
 <h3><a href="https://github.com/boostcampwm-2022/web32-bmNotion/wiki/Tech-Spec">tech spec</a><h3>
-<b>Conventions</b>
+<h2>Conventions</h2>
 <ul>
     <li><a href="https://github.com/boostcampwm-2022/web32-bmNotion/wiki/Commit-convention">commit</a></li>
     <li><a href="https://github.com/boostcampwm-2022/web32-bmNotion/wiki/Branch-Strategy">branch</a></li>
@@ -10,6 +10,11 @@
     <li><a href="https://github.com/boostcampwm-2022/web32-bmNotion/wiki/PR-Convention">Pull request</a></li>
 </ul>
 
+<h2> 기술 공유 </h2>
+
+<h2> 스프린트 </h2>
+
+<h2> :date: 데일리 스크럼 </h2>
 
 <h2> 주간 회고록 </h2>
 <ul>
