@@ -29,6 +29,8 @@
   <a href=""> Day 4 </a> <br>
   <a href=""> Day 5 </a> <br>
 </div>
+</details>
+<details>
 <summary>Week3</summary>
 <div markdown="1">
   <a href=""> Day 1 </a> <br>
@@ -37,6 +39,8 @@
   <a href=""> Day 4 </a> <br>
   <a href=""> Day 5 </a> <br>
 </div>
+</details>
+<details>
 <summary>Week4</summary>
 <div markdown="1">
   <a href=""> Day 1 </a> <br>
@@ -45,6 +49,8 @@
   <a href=""> Day 4 </a> <br>
   <a href=""> Day 5 </a> <br>
 </div>
+</details>
+<details>
 <summary>Week5</summary>
 <div markdown="1">
   <a href=""> Day 1 </a> <br>
