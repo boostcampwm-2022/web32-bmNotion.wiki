@@ -24,10 +24,10 @@
 <summary>Week2</summary>
 <div markdown="1">
 <ul>
-  <li><a href=""> Day 1 </a></li>
-  <li><a href=""> Day 2 </a></li>
-  <li><a href=""> Day 3 </a></li>
-  <li><a href=""> Day 4 </a></li>
+  <li><a href="https://github.com/boostcampwm-2022/web32-bmNotion/wiki/Week2-Day1-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC"> Day 1 </a></li>
+  <li><a href="https://github.com/boostcampwm-2022/web32-bmNotion/wiki/Week2-Day2-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC"> Day 2 </a></li>
+  <li><a href="https://github.com/boostcampwm-2022/web32-bmNotion/wiki/Week2-Day3-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC"> Day 3 </a></li>
+  <li><a href="https://github.com/boostcampwm-2022/web32-bmNotion/wiki/Week2-Day4-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC"> Day 4 </a></li>
 </ul> 
 </div>
 </details>
@@ -35,10 +35,10 @@
 <summary>Week3</summary>
 <div markdown="1">
 <ul>
-  <li><a href=""> Day 1 </a></li>
-  <li><a href=""> Day 2 </a></li>
-  <li><a href=""> Day 3 </a></li>
-  <li><a href=""> Day 4 </a></li>
+  <li><a href="https://github.com/boostcampwm-2022/web32-bmNotion/wiki/Week3-Day1-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC"> Day 1 </a></li>
+  <li><a href="https://github.com/boostcampwm-2022/web32-bmNotion/wiki/Week3-Day2-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC"> Day 2 </a></li>
+  <li><a href="https://github.com/boostcampwm-2022/web32-bmNotion/wiki/Week3-Day3-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC"> Day 3 </a></li>
+  <li><a href="https://github.com/boostcampwm-2022/web32-bmNotion/wiki/Week3-Day4-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC"> Day 4 </a></li>
 </ul> 
 </div>
 </details>
@@ -46,10 +46,10 @@
 <summary>Week4</summary>
 <div markdown="1">
 <ul>
-  <li><a href=""> Day 1 </a></li>
-  <li><a href=""> Day 2 </a></li>
-  <li><a href=""> Day 3 </a></li>
-  <li><a href=""> Day 4 </a></li>
+  <li><a href="https://github.com/boostcampwm-2022/web32-bmNotion/wiki/Week4-Day1-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC"> Day 1 </a></li>
+  <li><a href="https://github.com/boostcampwm-2022/web32-bmNotion/wiki/Week4-Day2-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC"> Day 2 </a></li>
+  <li><a href="https://github.com/boostcampwm-2022/web32-bmNotion/wiki/Week4-Day3-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC"> Day 3 </a></li>
+  <li><a href="https://github.com/boostcampwm-2022/web32-bmNotion/wiki/Week4-Day4-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC"> Day 4 </a></li>
 </ul> 
 </div>
 </details>
@@ -57,10 +57,10 @@
 <summary>Week5</summary>
 <div markdown="1">
 <ul>
-  <li><a href=""> Day 1 </a></li>
-  <li><a href=""> Day 2 </a></li>
-  <li><a href=""> Day 3 </a></li>
-  <li><a href=""> Day 4 </a></li>
+  <li><a href="https://github.com/boostcampwm-2022/web32-bmNotion/wiki/Week5-Day1-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC"> Day 1 </a></li>
+  <li><a href="https://github.com/boostcampwm-2022/web32-bmNotion/wiki/Week5-Day2-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC"> Day 2 </a></li>
+  <li><a href="https://github.com/boostcampwm-2022/web32-bmNotion/wiki/Week5-Day3-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC"> Day 3 </a></li>
+  <li><a href="https://github.com/boostcampwm-2022/web32-bmNotion/wiki/Week5-Day4-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC"> Day 4 </a></li>
 </ul> 
 </div>
 </details>
@@ -68,10 +68,10 @@
 <summary>Week6</summary>
 <div markdown="1">
 <ul>
-  <li><a href=""> Day 1 </a></li>
-  <li><a href=""> Day 2 </a></li>
-  <li><a href=""> Day 3 </a></li>
-  <li><a href=""> Day 4 </a></li>
+  <li><a href="https://github.com/boostcampwm-2022/web32-bmNotion/wiki/Week6-Day1-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC"> Day 1 </a></li>
+  <li><a href="https://github.com/boostcampwm-2022/web32-bmNotion/wiki/Week6-Day2-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC"> Day 2 </a></li>
+  <li><a href="https://github.com/boostcampwm-2022/web32-bmNotion/wiki/Week6-Day3-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC"> Day 3 </a></li>
+  <li><a href="https://github.com/boostcampwm-2022/web32-bmNotion/wiki/Week6-Day4-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC"> Day 4 </a></li>
 </ul> 
 </div>
 </details>
