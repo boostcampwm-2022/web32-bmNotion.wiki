@@ -23,11 +23,13 @@
 <details>
 <summary>Week2</summary>
 <div markdown="1">
-  <a href=""> Day 1 </a> <br>
+<ul>
+  <li><a href=""> Day 1 </a></li> <br>
   <a href=""> Day 2 </a> <br>
   <a href=""> Day 3 </a> <br>
   <a href=""> Day 4 </a> <br>
   <a href=""> Day 5 </a> <br>
+</ul> 
 </div>
 </details>
 <details>
