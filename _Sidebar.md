@@ -20,6 +20,13 @@
    <li><a href="https://github.com/boostcampwm-2022/web32-bmNotion/wiki/Week6-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8"> Week 6 </a></li>
 
 <h2> :date: 데일리 스크럼 </h2>
+<details>
+<summary>Week</summary>
+<div markdown="1">
+  <a href=""> Day 1 </a>
+  <a href=""> Day 1 </a>
+</div>
+</details>
 
 <h2> :seven: 주간 회고록 </h2>
 <ul>
