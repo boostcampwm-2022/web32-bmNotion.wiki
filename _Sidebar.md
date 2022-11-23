@@ -21,10 +21,37 @@
 
 <h2> :date: 데일리 스크럼 </h2>
 <details>
-<summary>Week</summary>
+<summary>Week2</summary>
 <div markdown="1">
-  <a href=""> Day 1 </a>
-  <a href=""> Day 1 </a>
+  <a href=""> Day 1 </a> <br>
+  <a href=""> Day 2 </a> <br>
+  <a href=""> Day 3 </a> <br>
+  <a href=""> Day 4 </a> <br>
+  <a href=""> Day 5 </a> <br>
+</div>
+<summary>Week3</summary>
+<div markdown="1">
+  <a href=""> Day 1 </a> <br>
+  <a href=""> Day 2 </a> <br>
+  <a href=""> Day 3 </a> <br>
+  <a href=""> Day 4 </a> <br>
+  <a href=""> Day 5 </a> <br>
+</div>
+<summary>Week4</summary>
+<div markdown="1">
+  <a href=""> Day 1 </a> <br>
+  <a href=""> Day 2 </a> <br>
+  <a href=""> Day 3 </a> <br>
+  <a href=""> Day 4 </a> <br>
+  <a href=""> Day 5 </a> <br>
+</div>
+<summary>Week5</summary>
+<div markdown="1">
+  <a href=""> Day 1 </a> <br>
+  <a href=""> Day 2 </a> <br>
+  <a href=""> Day 3 </a> <br>
+  <a href=""> Day 4 </a> <br>
+  <a href=""> Day 5 </a> <br>
 </div>
 </details>
 
