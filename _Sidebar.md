@@ -24,11 +24,11 @@
 <summary>Week2</summary>
 <div markdown="1">
 <ul>
-  <li><a href=""> Day 1 </a></li> <br>
-  <li><a href=""> Day 2 </a></li> <br>
-  <li><a href=""> Day 3 </a></li> <br>
-  <li><a href=""> Day 4 </a></li> <br>
-  <li><a href=""> Day 5 </a></li> <br>
+  <li><a href=""> Day 1 </a></li>
+  <li><a href=""> Day 2 </a></li>
+  <li><a href=""> Day 3 </a></li>
+  <li><a href=""> Day 4 </a></li>
+  <li><a href=""> Day 5 </a></li>
 </ul> 
 </div>
 </details>
@@ -36,11 +36,11 @@
 <summary>Week3</summary>
 <div markdown="1">
 <ul>
-  <li><a href=""> Day 1 </a></li> <br>
-  <li><a href=""> Day 2 </a></li> <br>
-  <li><a href=""> Day 3 </a></li> <br>
-  <li><a href=""> Day 4 </a></li> <br>
-  <li><a href=""> Day 5 </a></li> <br>
+  <li><a href=""> Day 1 </a></li>
+  <li><a href=""> Day 2 </a></li>
+  <li><a href=""> Day 3 </a></li>
+  <li><a href=""> Day 4 </a></li>
+  <li><a href=""> Day 5 </a></li>
 </ul> 
 </div>
 </details>
@@ -48,11 +48,11 @@
 <summary>Week4</summary>
 <div markdown="1">
 <ul>
-  <li><a href=""> Day 1 </a></li> <br>
-  <li><a href=""> Day 2 </a></li> <br>
-  <li><a href=""> Day 3 </a></li> <br>
-  <li><a href=""> Day 4 </a></li> <br>
-  <li><a href=""> Day 5 </a></li> <br>
+  <li><a href=""> Day 1 </a></li>
+  <li><a href=""> Day 2 </a></li>
+  <li><a href=""> Day 3 </a></li>
+  <li><a href=""> Day 4 </a></li>
+  <li><a href=""> Day 5 </a></li>
 </ul> 
 </div>
 </details>
@@ -60,11 +60,11 @@
 <summary>Week5</summary>
 <div markdown="1">
 <ul>
-  <li><a href=""> Day 1 </a></li> <br>
-  <li><a href=""> Day 2 </a></li> <br>
-  <li><a href=""> Day 3 </a></li> <br>
-  <li><a href=""> Day 4 </a></li> <br>
-  <li><a href=""> Day 5 </a></li> <br>
+  <li><a href=""> Day 1 </a></li>
+  <li><a href=""> Day 2 </a></li>
+  <li><a href=""> Day 3 </a></li>
+  <li><a href=""> Day 4 </a></li>
+  <li><a href=""> Day 5 </a></li>
 </ul> 
 </div>
 </details>
