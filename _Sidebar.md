@@ -26,7 +26,7 @@
 <ul>
    <li><a href=""> Week 1 </a></li>
    <li><a href="https://github.com/boostcampwm-2022/web32-bmNotion/wiki/11-18-%EC%A3%BC%EA%B0%84%ED%9A%8C%EA%B3%A0%EB%A1%9D"> Week 2 </a></li>
-   <li><a href=""> Week 3 </a></li>
+   <li><a href="https://github.com/boostcampwm-2022/web32-bmNotion/wiki/Week6-%EC%A3%BC%EA%B0%84-%ED%9A%8C%EA%B3%A0%EB%A1%9D"> Week 3 </a></li>
    <li><a href=""> Week 4 </a></li>
    <li><a href=""> Week 5 </a></li>
    <li><a href=""> Week 6 </a></li>
