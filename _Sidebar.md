@@ -23,7 +23,7 @@
 
 <h2> :seven: 주간 회고록 </h2>
 <ul>
-   <li><a href="https://github.com/boostcampwm-2022/web32-bmNotion/wiki/11-18-%EC%A3%BC%EA%B0%84%ED%9A%8C%EA%B3%A0%EB%A1%9D"> Week 2 </a></li>
+   <li><a href="https://github.com/boostcampwm-2022/web32-bmNotion/wiki/Week2-%EC%A3%BC%EA%B0%84%ED%9A%8C%EA%B3%A0%EB%A1%9D"> Week 2 </a></li>
    <li><a href="https://github.com/boostcampwm-2022/web32-bmNotion/wiki/Week3-%EC%A3%BC%EA%B0%84-%ED%9A%8C%EA%B3%A0%EB%A1%9D"> Week 3 </a></li>
    <li><a href="https://github.com/boostcampwm-2022/web32-bmNotion/wiki/Week4-%EC%A3%BC%EA%B0%84-%ED%9A%8C%EA%B3%A0%EB%A1%9D"> Week 4 </a></li>
    <li><a href="https://github.com/boostcampwm-2022/web32-bmNotion/wiki/Week5-%EC%A3%BC%EA%B0%84-%ED%9A%8C%EA%B3%A0%EB%A1%9D"> Week 5 </a></li>
