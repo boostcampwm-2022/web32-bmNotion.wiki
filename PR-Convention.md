@@ -1,6 +1,10 @@
 # PR Convention
-
-## PR template
+## PR Title
+```
+[#{이슈번호}] {커밋 헤더}: 수정 내용
+ex) [#67] Feat: 블록 기능 추가
+```
+## PR Template
 
 ### Template 경로
 `root/.github/PULL_REQUEST_TEMPLATE.md`
