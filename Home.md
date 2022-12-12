@@ -6,7 +6,7 @@
 
 |J064|J175|J178|J190|
 |---|---|---|---|
-|사진|사진|<img src='https://user-images.githubusercontent.com/73741112/201021968-869346ed-9bc5-424c-a823-c4352379f643.jpeg' width="90" height="120">|<img src="https://user-images.githubusercontent.com/82529771/201257534-e18423d3-30f6-4605-b7a0-8b8b104b7fd3.png" width="90" height="120">|
+|사진|<img src='https://user-images.githubusercontent.com/36416495/206983287-49a706c9-d016-4fa2-b5b5-9219f9f53995.png' width="90" height="120">|<img src='https://user-images.githubusercontent.com/73741112/201021968-869346ed-9bc5-424c-a823-c4352379f643.jpeg' width="90" height="120">|<img src="https://user-images.githubusercontent.com/82529771/201257534-e18423d3-30f6-4605-b7a0-8b8b104b7fd3.png" width="90" height="120">|
 |[@김현호](https://github.com/hhnn0)|[@장현준](https://github.com/jhj9109)|[@전인성](https://github.com/jis8140)|[@정현우](https://github.com/ingyobot)|
 
 [📜Team ground rule](https://github.com/boostcampwm-2022/web32-bmNotion/wiki/%F0%9F%93%9CTeam-ground-rule)
