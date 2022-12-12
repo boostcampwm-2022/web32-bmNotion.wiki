@@ -34,8 +34,8 @@
 * :books: [Story Board](https://www.figma.com/file/ArXJTWAcg7QkQBcpoLjotw/bmNotion?node-id=65%3A1227)
 
 ## 기술 스택
-![NodeJS](https://img.shields.io/badge/Node.js-v14.4.0-339933?logo=node.js&style=plastic)
-![typescript](https://img.shields.io/badge/typescript-v4.1.2-007acc?logo=typescript&style=plastic)
+![NodeJS](https://img.shields.io/badge/Node.js-v16.14.2-339933?logo=node.js&style=plastic)
+![typescript](https://img.shields.io/badge/typescript-v4.8.4-007acc?logo=typescript&style=plastic)
 ![javascript](https://img.shields.io/badge/javascript-ES2020-yellow?logo=javascript&style=plastic)
 ![react](https://img.shields.io/badge/react-v17.0.1-61dafb?logo=React&style=plastic)
 ![express](https://img.shields.io/badge/express-v4.17.1-eee?logo=Express&style=plastic)
