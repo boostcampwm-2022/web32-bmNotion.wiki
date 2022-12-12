@@ -6,7 +6,7 @@
 
 |J064|J175|J178|J190|
 |---|---|---|---|
-|사진|<img src='https://user-images.githubusercontent.com/36416495/206983287-49a706c9-d016-4fa2-b5b5-9219f9f53995.png' width="90" height="120">|<img src='https://user-images.githubusercontent.com/73741112/201021968-869346ed-9bc5-424c-a823-c4352379f643.jpeg' width="90" height="120">|<img src="https://user-images.githubusercontent.com/82529771/201257534-e18423d3-30f6-4605-b7a0-8b8b104b7fd3.png" width="90" height="120">|
+|<img src="https://user-images.githubusercontent.com/89392012/206983783-e562b0fb-2a90-4ef0-b7bc-adfacd0c6450.png" width="90" >|<img src='https://user-images.githubusercontent.com/36416495/206983287-49a706c9-d016-4fa2-b5b5-9219f9f53995.png' width="90" height="120">|<img src='https://user-images.githubusercontent.com/73741112/201021968-869346ed-9bc5-424c-a823-c4352379f643.jpeg' width="90" height="120">|<img src="https://user-images.githubusercontent.com/82529771/201257534-e18423d3-30f6-4605-b7a0-8b8b104b7fd3.png" width="90" height="120">|
 |[@김현호](https://github.com/hhnn0)|[@장현준](https://github.com/jhj9109)|[@전인성](https://github.com/jis8140)|[@정현우](https://github.com/ingyobot)|
 
 [📜Team ground rule](https://github.com/boostcampwm-2022/web32-bmNotion/wiki/%F0%9F%93%9CTeam-ground-rule)
@@ -16,7 +16,7 @@
 
 
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/73741112/201063725-7351263b-d965-489c-b24a-5eca98f836e6.png" alt="logo" width="350" height="350" />
+  <img src="https://user-images.githubusercontent.com/89392012/206983590-4d2142da-35fb-4cd6-8cc8-55d39bf0ba3b.png" alt="logo" width="350" height="350" />
 </p> 
 
 ### 💻 프로젝트 개요
