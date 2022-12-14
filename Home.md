@@ -23,9 +23,9 @@
 
 팀 단위의 워크 스페이스 관리 및 실시간 문서 작업을 제공하는 웹 서비스입니다.
 
-### 🎓 기획 의도 및 프로젝트 목표
+### 📌 기획 의도 및 프로젝트 목표
 
-저희 이번 프로젝트의 목표는 서비스 제공의 목적을 두기 보다는 하나의 주제에 대한 학습에 초점을 맞췄습니다. 주제에 관련해서는 많은 토론을 통해 구현해볼 요소가 많고, 확장성이 큰 에디터를 주제로 선정하였고, 다양한 협업 에디터 서비스 중 노션을 벤치마킹하기로 결정하였습니다. 노션을 선택한 이유로는 노션이 큰 성장세를 보이는만큼, 노션의 동작방식을 분석하고 구현하는 과정에서 질 높은 학습이 일어날 것이라고 생각했습니다.
+기존의 서비스들이 웹으로 이식되어 가는 현대 웹 어플리케이션의 흐름에 맞는 서비스를 개발하기로 했습니다. 그 과정에서 사용자의 다양한 동작에 대응할 수 있는 서비스인 에디터를 선정했습니다. 웹 서비스라는 장점을 살려 실시간 공동 편집 기능을 추가했고, 사용자의 편의성을 위해 팀 단위의 문서 그룹화와 블록 단위의 페이지 관리 기능을 추가했습니다. 이 과정에서 전체적인 동작은 Notion을 참고하되 구성 및 구조는 자체적으로 개발하기로 기획했습니다.
 
 ### 💁🏻 Wiki
 
@@ -34,18 +34,25 @@
 * :books: [Story Board](https://www.figma.com/file/ArXJTWAcg7QkQBcpoLjotw/bmNotion?node-id=65%3A1227)
 
 ## 기술 스택
-![NodeJS](https://img.shields.io/badge/Node.js-v16.14.2-339933?logo=node.js&style=plastic)
-![typescript](https://img.shields.io/badge/typescript-v4.8.4-007acc?logo=typescript&style=plastic)
-![javascript](https://img.shields.io/badge/javascript-ES2020-yellow?logo=javascript&style=plastic)
-![react](https://img.shields.io/badge/react-v17.0.1-61dafb?logo=React&style=plastic)
-![express](https://img.shields.io/badge/express-v4.17.1-eee?logo=Express&style=plastic)
-![webpack](https://img.shields.io/badge/webpack-v5.6.0-8dd6f9?logo=Webpack&style=plastic)
-![jotai]()
-![styled components]()
-![mongoDB]()
-![Ncloud]()
-![NGINX]()
-![pm2]()
+
+<p align="center">
+<img src="https://user-images.githubusercontent.com/73741112/207519106-6e317c01-3104-4f80-853a-74dcd52fb189.png" width="500" >
+
+<br>
+
+<img src="https://img.shields.io/badge/node.js-339933?style=for-the-badge&logo=Node.js&logoColor=white">
+<img src="https://img.shields.io/badge/typescript-3178C6?style=for-the-badge&logo=typescript&logoColor=white">
+<img src="https://img.shields.io/badge/javascript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black">
+<img src="https://img.shields.io/badge/react-61DAFB?style=for-the-badge&logo=react&logoColor=black">
+<img src="https://img.shields.io/badge/express-000000?style=for-the-badge&logo=express&logoColor=white">
+<img src="https://img.shields.io/badge/webpack-8DD6F9?style=for-the-badge&logo=webpack&logoColor=white">
+<img src="https://img.shields.io/badge/jotai-97979A?style=for-the-badge&logo=jotai&logoColor=black">
+<img src="https://img.shields.io/badge/styled-components-DB7093?style=for-the-badge&logo=styled-components&logoColor=white">
+<img src="https://img.shields.io/badge/mongoDB-47A248?style=for-the-badge&logo=MongoDB&logoColor=white">
+<img src="https://img.shields.io/badge/nginx-009639?style=for-the-badge&logo=nginx&logoColor=white">
+<img src="https://img.shields.io/badge/pm2-2B037A?style=for-the-badge&logo=pm2&logoColor=black">
+<img src="https://img.shields.io/badge/github-181717?style=for-the-badge&logo=github&logoColor=white">
+</p>
 
 ## 기능
 ### 🎛️ 마크다운 기반 에디터
