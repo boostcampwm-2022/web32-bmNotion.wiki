@@ -60,9 +60,8 @@
 
 > 페이지의 내용을 블록 단위로 관리할 수 있습니다.
 > 
-<img src="https://user-images.githubusercontent.com/82529771/207522957-94082b6b-5798-4ddf-be58-27d57de96883.gif" alt="logo" width="400" />
-<br>
-<img src="https://user-images.githubusercontent.com/82529771/207522978-22148764-18ff-4c70-afdc-e7dcedafe0e9.gif" alt="logo" width="400" />
+
+|<img src="https://user-images.githubusercontent.com/82529771/207522957-94082b6b-5798-4ddf-be58-27d57de96883.gif" alt="logo" width="400" />|<img src="https://user-images.githubusercontent.com/82529771/207522978-22148764-18ff-4c70-afdc-e7dcedafe0e9.gif" alt="logo" width="400" />
 
 
 - 블록의 타입을 설정하여 텍스트의 스타일을 설정하거나 특수한 블록을 추가할 수 있습니다.
