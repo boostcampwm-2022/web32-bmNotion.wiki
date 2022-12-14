@@ -1,6 +1,6 @@
 # 12 / 12 데일리 스크럼
 
-# Today Todo
+### Today Todo
 
 - 2차 배포
 - 문서작업
