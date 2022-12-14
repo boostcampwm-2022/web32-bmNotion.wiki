@@ -2,6 +2,7 @@
 <h2>프로젝트</h2>
 <h3><a href="https://github.com/boostcampwm-2022/web32-bmNotion/wiki/%F0%9F%93%9CTeam-ground-rule">그라운드 룰</a><h3>
 <h3><a href="https://github.com/boostcampwm-2022/web32-bmNotion/wiki/Tech-Spec">tech spec</a><h3>
+<a href="https://youtu.be/bPu1uMOYzlw">시연 영상</a>
 <h2> :a: Conventions</h2>
 <ul>
     <li><a href="https://github.com/boostcampwm-2022/web32-bmNotion/wiki/Commit-convention">commit</a></li>
