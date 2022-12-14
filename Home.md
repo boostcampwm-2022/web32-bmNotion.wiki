@@ -1,3 +1,12 @@
+
+![드래그 앤 드롭](https://user-images.githubusercontent.com/82529771/207522950-c7901705-b265-4343-ac16-1818a98f83af.gif)
+![마크다운 편집](https://user-images.githubusercontent.com/82529771/207522957-94082b6b-5798-4ddf-be58-27d57de96883.gif)
+![버튼 조작](https://user-images.githubusercontent.com/82529771/207522961-7de6b084-810d-4cb8-aa51-00a3ed395638.gif)
+![블록 다중 선택](https://user-images.githubusercontent.com/82529771/207522967-efcb432c-2b90-4871-97fa-0f62701fdc47.gif)
+![실시간 편집](https://user-images.githubusercontent.com/82529771/207522970-1a81edd9-da42-40a9-9846-1568f0f3df89.gif)
+![유저 초대](https://user-images.githubusercontent.com/82529771/207522974-a650c259-6014-49fd-9735-cddc72e4ed44.gif)
+![이미지 붙여넣기](https://user-images.githubusercontent.com/82529771/207522978-22148764-18ff-4c70-afdc-e7dcedafe0e9.gif)
+![페이지 추가](https://user-images.githubusercontent.com/82529771/207522980-b41980de-fe58-4b84-8ef8-5807346d0c2f.gif)
 ## 팀 _BM Notion_
 
 ### Never Break Mind
