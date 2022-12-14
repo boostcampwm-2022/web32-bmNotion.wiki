@@ -36,7 +36,7 @@
 ## 기술 스택
 
 <p align="center">
-<img src="https://user-images.githubusercontent.com/73741112/207519106-6e317c01-3104-4f80-853a-74dcd52fb189.png" width="700" >
+<img src="https://user-images.githubusercontent.com/73741112/207519106-6e317c01-3104-4f80-853a-74dcd52fb189.png" width="750" >
 
 <br>
 
