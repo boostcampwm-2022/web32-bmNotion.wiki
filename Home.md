@@ -64,26 +64,31 @@
 <br>
 <img src="https://user-images.githubusercontent.com/82529771/207522957-94082b6b-5798-4ddf-be58-27d57de96883.gif" alt="마크다운 " width="400" />
 <br>
+
 * 마크다운 문법을 사용하여 블록의 스타일 변경 및 텍스트 입력이 가능합니다.
 
 <br>
 <img src="https://user-images.githubusercontent.com/82529771/207522961-7de6b084-810d-4cb8-aa51-00a3ed395638.gif" alt="logo" width="400" />
 <br>
+
 * 버튼 동작을 통해 블록 추가 및 블록의 스타일 변경이 가능합니다.
 
 <br>
 <img src="https://user-images.githubusercontent.com/82529771/207522950-c7901705-b265-4343-ac16-1818a98f83af.gif" alt="logo" width="400" />
 <br>
+
 * 버튼 동작을 통해 드래그 앤 드롭하여 블록 순서 변경이 가능합니다.
 
 <br>
 <img src="https://user-images.githubusercontent.com/82529771/207522978-22148764-18ff-4c70-afdc-e7dcedafe0e9.gif" alt="logo" width="400" />
 <br>
+
 * 클립보드 붙여넣기를 통해 이미지를 이미지블록으로 추가할 수 있습니다.
 
 <br>
 <img src="https://user-images.githubusercontent.com/82529771/207522967-efcb432c-2b90-4871-97fa-0f62701fdc47.gif" alt="logo" width="400" />
 <br>
+
 * 드래그를 통해 블록 선택 및 다중 블록에 대한 버튼 동작이 가능합니다.
 
 ### ⚙️ 워크스페이스 관리
@@ -100,7 +105,9 @@
 <br>
 <img src="https://user-images.githubusercontent.com/82529771/207522980-b41980de-fe58-4b84-8ef8-5807346d0c2f.gif" alt="logo" width="400" />
 <br>
+
 * 새로운 페이지를 생성하고 삭제할 수 있습니다.
+
 ### ⛓️ 실시간 공동 편집
 
 
@@ -109,4 +116,5 @@
 <br>
 <img src="https://user-images.githubusercontent.com/82529771/207522970-1a81edd9-da42-40a9-9846-1568f0f3df89.gif" alt="logo" width="400" />
 <br>
+
 * 워크스페이스에 초대된 팀원간의 실시간 문서 편집이 제공됩니다.
